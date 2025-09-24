@@ -6,30 +6,23 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		E28EAC5B2E84191200439799 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E28EAC542E84191200439799 /* Assets.xcassets */; };
+		E28EAC5D2E84191200439799 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = E28EAC572E84191200439799 /* LaunchScreen.storyboard */; };
+		E28EAC5E2E84191200439799 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = E28EAC532E84191200439799 /* AppDelegate.swift */; };
+		E28EAC5F2E84191200439799 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = E28EAC582E84191200439799 /* SceneDelegate.swift */; };
+		E28EAC602E84191200439799 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E28EAC592E84191200439799 /* ViewController.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		E28EAC3B2E84168000439799 /* random-user-showcase.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "random-user-showcase.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		E28EAC532E84191200439799 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		E28EAC542E84191200439799 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E28EAC552E84191200439799 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		E28EAC562E84191200439799 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		E28EAC582E84191200439799 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		E28EAC592E84191200439799 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		E28EAC4D2E84168300439799 /* Exceptions for "random-user-showcase" folder in "random-user-showcase" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = E28EAC3A2E84168000439799 /* random-user-showcase */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		E28EAC3D2E84168000439799 /* random-user-showcase */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				E28EAC4D2E84168300439799 /* Exceptions for "random-user-showcase" folder in "random-user-showcase" target */,
-			);
-			path = "random-user-showcase";
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		E28EAC382E84168000439799 /* Frameworks */ = {
@@ -45,7 +38,7 @@
 		E28EAC322E84168000439799 = {
 			isa = PBXGroup;
 			children = (
-				E28EAC3D2E84168000439799 /* random-user-showcase */,
+				E28EAC5A2E84191200439799 /* random-user-showcase */,
 				E28EAC3C2E84168000439799 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -56,6 +49,51 @@
 				E28EAC3B2E84168000439799 /* random-user-showcase.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		E28EAC5A2E84191200439799 /* random-user-showcase */ = {
+			isa = PBXGroup;
+			children = (
+				E28EAC532E84191200439799 /* AppDelegate.swift */,
+				E28EAC582E84191200439799 /* SceneDelegate.swift */,
+				E28EAC552E84191200439799 /* Info.plist */,
+				E28EAC612E84191700439799 /* Model */,
+				E28EAC622E84191F00439799 /* ViewModel */,
+				E28EAC632E84192A00439799 /* View */,
+				E28EAC642E84198900439799 /* Resources */,
+			);
+			path = "random-user-showcase";
+			sourceTree = "<group>";
+		};
+		E28EAC612E84191700439799 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		E28EAC622E84191F00439799 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		E28EAC632E84192A00439799 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				E28EAC592E84191200439799 /* ViewController.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		E28EAC642E84198900439799 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E28EAC572E84191200439799 /* LaunchScreen.storyboard */,
+				E28EAC542E84191200439799 /* Assets.xcassets */,
+			);
+			path = Resources;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -72,9 +110,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				E28EAC3D2E84168000439799 /* random-user-showcase */,
 			);
 			name = "random-user-showcase";
 			packageProductDependencies = (
@@ -122,6 +157,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E28EAC5B2E84191200439799 /* Assets.xcassets in Resources */,
+				E28EAC5D2E84191200439799 /* LaunchScreen.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -132,10 +169,24 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E28EAC5E2E84191200439799 /* AppDelegate.swift in Sources */,
+				E28EAC5F2E84191200439799 /* SceneDelegate.swift in Sources */,
+				E28EAC602E84191200439799 /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		E28EAC572E84191200439799 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				E28EAC562E84191200439799 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		E28EAC4F2E84168300439799 /* Debug */ = {
