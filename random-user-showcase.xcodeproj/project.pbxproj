@@ -11,7 +11,11 @@
 		E28EAC5D2E84191200439799 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = E28EAC572E84191200439799 /* LaunchScreen.storyboard */; };
 		E28EAC5E2E84191200439799 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = E28EAC532E84191200439799 /* AppDelegate.swift */; };
 		E28EAC5F2E84191200439799 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = E28EAC582E84191200439799 /* SceneDelegate.swift */; };
-		E28EAC602E84191200439799 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E28EAC592E84191200439799 /* ViewController.swift */; };
+		E28EAC602E84191200439799 /* ProfileViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E28EAC592E84191200439799 /* ProfileViewController.swift */; };
+		E28EAC662E841FE800439799 /* ProfileSwiftUIView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E28EAC652E841FE200439799 /* ProfileSwiftUIView.swift */; };
+		E28EAC682E854F7E00439799 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = E28EAC672E854F7C00439799 /* User.swift */; };
+		E28EAC6A2E85517600439799 /* ProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E28EAC692E85517200439799 /* ProfileViewModel.swift */; };
+		E28EAC6D2E85520600439799 /* APIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E28EAC6C2E85520400439799 /* APIService.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -21,7 +25,11 @@
 		E28EAC552E84191200439799 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		E28EAC562E84191200439799 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		E28EAC582E84191200439799 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
-		E28EAC592E84191200439799 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		E28EAC592E84191200439799 /* ProfileViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewController.swift; sourceTree = "<group>"; };
+		E28EAC652E841FE200439799 /* ProfileSwiftUIView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileSwiftUIView.swift; sourceTree = "<group>"; };
+		E28EAC672E854F7C00439799 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		E28EAC692E85517200439799 /* ProfileViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewModel.swift; sourceTree = "<group>"; };
+		E28EAC6C2E85520400439799 /* APIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIService.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -61,6 +69,7 @@
 				E28EAC622E84191F00439799 /* ViewModel */,
 				E28EAC632E84192A00439799 /* View */,
 				E28EAC642E84198900439799 /* Resources */,
+				E28EAC6B2E8551EC00439799 /* Services */,
 			);
 			path = "random-user-showcase";
 			sourceTree = "<group>";
@@ -68,6 +77,7 @@
 		E28EAC612E84191700439799 /* Model */ = {
 			isa = PBXGroup;
 			children = (
+				E28EAC672E854F7C00439799 /* User.swift */,
 			);
 			path = Model;
 			sourceTree = "<group>";
@@ -75,6 +85,7 @@
 		E28EAC622E84191F00439799 /* ViewModel */ = {
 			isa = PBXGroup;
 			children = (
+				E28EAC692E85517200439799 /* ProfileViewModel.swift */,
 			);
 			path = ViewModel;
 			sourceTree = "<group>";
@@ -82,7 +93,8 @@
 		E28EAC632E84192A00439799 /* View */ = {
 			isa = PBXGroup;
 			children = (
-				E28EAC592E84191200439799 /* ViewController.swift */,
+				E28EAC652E841FE200439799 /* ProfileSwiftUIView.swift */,
+				E28EAC592E84191200439799 /* ProfileViewController.swift */,
 			);
 			path = View;
 			sourceTree = "<group>";
@@ -94,6 +106,14 @@
 				E28EAC542E84191200439799 /* Assets.xcassets */,
 			);
 			path = Resources;
+			sourceTree = "<group>";
+		};
+		E28EAC6B2E8551EC00439799 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				E28EAC6C2E85520400439799 /* APIService.swift */,
+			);
+			path = Services;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -169,9 +189,13 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E28EAC6A2E85517600439799 /* ProfileViewModel.swift in Sources */,
+				E28EAC6D2E85520600439799 /* APIService.swift in Sources */,
 				E28EAC5E2E84191200439799 /* AppDelegate.swift in Sources */,
 				E28EAC5F2E84191200439799 /* SceneDelegate.swift in Sources */,
-				E28EAC602E84191200439799 /* ViewController.swift in Sources */,
+				E28EAC662E841FE800439799 /* ProfileSwiftUIView.swift in Sources */,
+				E28EAC682E854F7E00439799 /* User.swift in Sources */,
+				E28EAC602E84191200439799 /* ProfileViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
