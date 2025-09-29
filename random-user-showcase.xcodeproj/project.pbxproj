@@ -16,6 +16,7 @@
 		E28EAC682E854F7E00439799 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = E28EAC672E854F7C00439799 /* User.swift */; };
 		E28EAC6A2E85517600439799 /* ProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E28EAC692E85517200439799 /* ProfileViewModel.swift */; };
 		E28EAC6D2E85520600439799 /* APIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E28EAC6C2E85520400439799 /* APIService.swift */; };
+		E28EAC6F2E8A9D5200439799 /* InfoType.swift in Sources */ = {isa = PBXBuildFile; fileRef = E28EAC6E2E8A9D5000439799 /* InfoType.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -30,6 +31,7 @@
 		E28EAC672E854F7C00439799 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
 		E28EAC692E85517200439799 /* ProfileViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewModel.swift; sourceTree = "<group>"; };
 		E28EAC6C2E85520400439799 /* APIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIService.swift; sourceTree = "<group>"; };
+		E28EAC6E2E8A9D5000439799 /* InfoType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoType.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -77,6 +79,7 @@
 		E28EAC612E84191700439799 /* Model */ = {
 			isa = PBXGroup;
 			children = (
+				E28EAC6E2E8A9D5000439799 /* InfoType.swift */,
 				E28EAC672E854F7C00439799 /* User.swift */,
 			);
 			path = Model;
@@ -195,6 +198,7 @@
 				E28EAC5F2E84191200439799 /* SceneDelegate.swift in Sources */,
 				E28EAC662E841FE800439799 /* ProfileSwiftUIView.swift in Sources */,
 				E28EAC682E854F7E00439799 /* User.swift in Sources */,
+				E28EAC6F2E8A9D5200439799 /* InfoType.swift in Sources */,
 				E28EAC602E84191200439799 /* ProfileViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
