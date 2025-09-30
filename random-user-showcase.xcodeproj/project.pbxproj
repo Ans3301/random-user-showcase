@@ -17,6 +17,8 @@
 		E28EAC6A2E85517600439799 /* ProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E28EAC692E85517200439799 /* ProfileViewModel.swift */; };
 		E28EAC6D2E85520600439799 /* APIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E28EAC6C2E85520400439799 /* APIService.swift */; };
 		E28EAC6F2E8A9D5200439799 /* InfoType.swift in Sources */ = {isa = PBXBuildFile; fileRef = E28EAC6E2E8A9D5000439799 /* InfoType.swift */; };
+		E28EAC722E8AA22F00439799 /* ThemeManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E28EAC712E8AA22C00439799 /* ThemeManager.swift */; };
+		E28EAC752E8C44CC00439799 /* LoggerExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = E28EAC742E8C44C900439799 /* LoggerExtension.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -32,6 +34,8 @@
 		E28EAC692E85517200439799 /* ProfileViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewModel.swift; sourceTree = "<group>"; };
 		E28EAC6C2E85520400439799 /* APIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIService.swift; sourceTree = "<group>"; };
 		E28EAC6E2E8A9D5000439799 /* InfoType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoType.swift; sourceTree = "<group>"; };
+		E28EAC712E8AA22C00439799 /* ThemeManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeManager.swift; sourceTree = "<group>"; };
+		E28EAC742E8C44C900439799 /* LoggerExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoggerExtension.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -72,6 +76,8 @@
 				E28EAC632E84192A00439799 /* View */,
 				E28EAC642E84198900439799 /* Resources */,
 				E28EAC6B2E8551EC00439799 /* Services */,
+				E28EAC702E8AA21B00439799 /* Helpers */,
+				E28EAC732E8C44AA00439799 /* Extensions */,
 			);
 			path = "random-user-showcase";
 			sourceTree = "<group>";
@@ -117,6 +123,22 @@
 				E28EAC6C2E85520400439799 /* APIService.swift */,
 			);
 			path = Services;
+			sourceTree = "<group>";
+		};
+		E28EAC702E8AA21B00439799 /* Helpers */ = {
+			isa = PBXGroup;
+			children = (
+				E28EAC712E8AA22C00439799 /* ThemeManager.swift */,
+			);
+			path = Helpers;
+			sourceTree = "<group>";
+		};
+		E28EAC732E8C44AA00439799 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				E28EAC742E8C44C900439799 /* LoggerExtension.swift */,
+			);
+			path = Extensions;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -193,10 +215,12 @@
 			buildActionMask = 2147483647;
 			files = (
 				E28EAC6A2E85517600439799 /* ProfileViewModel.swift in Sources */,
+				E28EAC752E8C44CC00439799 /* LoggerExtension.swift in Sources */,
 				E28EAC6D2E85520600439799 /* APIService.swift in Sources */,
 				E28EAC5E2E84191200439799 /* AppDelegate.swift in Sources */,
 				E28EAC5F2E84191200439799 /* SceneDelegate.swift in Sources */,
 				E28EAC662E841FE800439799 /* ProfileSwiftUIView.swift in Sources */,
+				E28EAC722E8AA22F00439799 /* ThemeManager.swift in Sources */,
 				E28EAC682E854F7E00439799 /* User.swift in Sources */,
 				E28EAC6F2E8A9D5200439799 /* InfoType.swift in Sources */,
 				E28EAC602E84191200439799 /* ProfileViewController.swift in Sources */,
